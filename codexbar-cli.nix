@@ -2,16 +2,16 @@
 
 let
   pname = "codexbar-cli";
-  version = "0.85.0";
+  version = "0.86.0";
 
   assets = {
     x86_64-linux = {
       name = "CodexBarCLI-v${version}-linux-x86_64.tar.gz";
-      hash = "sha256-rapce04J4msTXluVhwWnRhibKJref8PCax0FOCWVcqU=";
+      hash = "sha256-jt6ev5MnJ2BgNDam0RdJXqdtxJW30q9vXKX6wHYWwjM=";
     };
     aarch64-linux = {
       name = "CodexBarCLI-v${version}-linux-aarch64.tar.gz";
-      hash = "sha256-IJ1HXSPmdvRjWQyfMExYwGc7kk72GMWLxGKd7nnkILU=";
+      hash = "sha256-ckPMV6ox4zfJcmFGYHzBvuKx2lpZAXS+SN7BD4j8CVU=";
     };
   };
 
